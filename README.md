@@ -1,6 +1,6 @@
 # Fill a gap before the news
 
-**Radio** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2903) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#fill-a-gap-before-the-news)
+**Radio** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2903)
 
 **What fits in forty seconds?** A presenter needs to reach the news on time. Picking the longest clip that fits leaves less silence to fill.
 
